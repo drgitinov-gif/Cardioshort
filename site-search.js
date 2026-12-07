@@ -6,7 +6,7 @@
     'non-dilated-left-ventricular-cardiomyopathy.html','arrhythmogenic-right-ventricular-cardiomyopathy.html','restrictive-cardiomyopathy.html','left-ventricular-noncompaction.html',
     'valvular.html','aortic-stenosis.html','aortic-regurgitation.html','mitral-regurgitation.html','mitral-stenosis.html','tricuspid-regurgitation.html',
     'pericarditis.html','myocarditis.html','infective-endocarditis.html','congenital-heart-disease.html','pulmonary-embolism.html',
-    'anticoagulation.html','lipids.html','prevention.html','prevent.html','echocardiography.html','calculators.html','score2.html','topics.html'
+    'anticoagulation.html','anticoagulation-surgery.html','lipids.html','prevention.html','prevent.html','echocardiography.html','calculators.html','score2.html','topics.html'
   ];
 
   const normalize = s => (s || '')
